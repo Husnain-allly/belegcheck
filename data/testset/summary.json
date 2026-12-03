@@ -1,0 +1,54 @@
+{
+  "kept": 42,
+  "dropped": {
+    "same invoice, other version": 66,
+    "deliberately invalid (fail folder)": 25,
+    "seller not German (FR)": 8,
+    "seller not German (GB)": 5,
+    "total not printed (XML does not match PDF)": 2,
+    "seller not German (None)": 2,
+    "no embedded xml": 1
+  },
+  "by_flavour": {
+    "cii": 28,
+    "zugferd1": 14
+  },
+  "by_doc_type": {
+    "380": 32,
+    "204": 1,
+    "387": 1,
+    "575": 4,
+    "384": 3,
+    "751": 1
+  },
+  "pages": {
+    "3": 13,
+    "2": 11,
+    "4": 2,
+    "1": 16
+  },
+  "field_coverage": {
+    "invoice_number": "39 printed / 42 labelled",
+    "invoice_date": "41 printed / 42 labelled",
+    "due_date": "20 printed / 21 labelled",
+    "seller_name": "42 printed / 42 labelled",
+    "seller_vat_id": "37 printed / 37 labelled",
+    "buyer_name": "41 printed / 42 labelled",
+    "currency": "34 printed / 41 labelled",
+    "net_amount": "41 printed / 42 labelled",
+    "vat_amount": "40 printed / 42 labelled",
+    "gross_amount": "42 printed / 42 labelled",
+    "iban": "16 printed / 17 labelled",
+    "vat_rates": "34 printed / 41 labelled"
+  },
+  "vat_rates": {
+    "7,19": 11,
+    "7": 4,
+    "19": 12,
+    "0": 5,
+    "19,7": 7,
+    "16.34": 1,
+    "": 1,
+    "20,5.5": 1
+  }
+}
